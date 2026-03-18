@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap');
+
+:root {
+    --primary: #B91C1C;
+    /* Red 700 */
+    --primary-light: #EF4444;
+    /* Red 500 */
+    --primary-dark: #7F1D1D;
+    /* Red 900 */
+    --secondary: #EAB308;
+    /* Yellow 600/Gold */
+    --accent: #15803D;
+    /* Green 700 - Logo Landscape */
+    --text-dark: #0F172A;
+    /* Slate 950 */
+    --text-light: #64748B;
+    --glass: rgba(255, 255, 255, 0.7);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    /* Modern weighting */
+}
+
+.glass-card {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.hover-lift {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+}
+
+.bg-gradient-brand {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+}
+
+.section-padding {
+    padding: 6rem 0;
+}
+
+/* Animations */
+.carousel-slide.opacity-100 .hero-slide-bg {
+    animation: zoomBackwards 8s linear forwards;
+}
+
+@keyframes zoomBackwards {
+    0% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.slide-up {
+    animation: slideUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    opacity: 0;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Marquee Animation (Right to Left) */
+.animate-marquee-rl {
+    display: inline-flex;
+    animation: marquee-rl 40s linear infinite;
+    gap: 2rem;
+}
+
+@keyframes marquee-rl {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.testimonial-card {
+    flex: 0 0 400px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px border rgba(255, 255, 255, 0.1);
+    border-radius: 1.5rem;
+    padding: 2.5rem;
+    transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-5px);
+    border-color: var(--brand-accent);
+}
+
+.carousel-slide {
+    transition: opacity 1.5s ease-in-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 10px;
+    border: 3px solid #f8fafc;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-dark);
+}

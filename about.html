@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Cleansed Project Uganda Ltd</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            primary: '#B91C1C', // Red 700
+                            secondary: '#EAB308', // Yellow 600
+                            accent: '#F59E0B', // Amber 500
+                        },
+                        primary: {
+                            DEFAULT: '#B91C1C',
+                            light: '#EF4444',
+                            dark: '#7F1D1D',
+                        },
+                        secondary: {
+                            DEFAULT: '#EAB308',
+                            light: '#FACC15',
+                        },
+                        slate: {
+                            950: '#020617',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+    <!-- Top Header Bar -->
+    <div class="bg-slate-950 text-white py-2.5 hidden lg:block border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center text-sm font-medium">
+            <div class="flex items-center gap-8">
+                <a href="mailto:mariebiynx@gmail.com"
+                    class="flex items-center gap-2 hover:text-brand-accent transition-colors">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                    mariebiynx@gmail.com
+                </a>
+                <span class="flex items-center gap-2">
+                    <i data-lucide="phone" class="w-4 h-4"></i>
+                    +256 751 585 499
+                </span>
+                <span class="flex items-center gap-2">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                    Manafwa, Uganda
+                </span>
+            </div>
+            <div class="flex items-center gap-5">
+                <span class="text-white/60 mr-2 uppercase tracking-tighter text-[10px] font-bold">Follow Us:</span>
+                <a href="#" class="hover:text-brand-accent transition-colors"><i data-lucide="facebook"
+                        class="w-4 h-4"></i></a>
+                <a href="#" class="hover:text-brand-accent transition-colors"><i data-lucide="twitter"
+                        class="w-4 h-4"></i></a>
+                <a href="#" class="hover:text-brand-accent transition-colors"><i data-lucide="instagram"
+                        class="w-4 h-4"></i></a>
+                <a href="#" class="hover:text-brand-accent transition-colors"><i data-lucide="linkedin"
+                        class="w-4 h-4"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white/95 backdrop-blur-md sticky top-0 z-50 shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-3">
+                    <a href="index.html" class="flex items-center gap-3">
+                        <img src="organ-Logo.jpeg" alt="Cleansed Project Logo" class="h-14 w-auto">
+                        <div class="hidden sm:block">
+                            <span class="block text-primary-dark font-extrabold text-xl leading-none uppercase">CLEANSED
+                                PROJECT</span>
+                            <span
+                                class="block text-primary font-bold text-xs mt-1 uppercase tracking-widest text-right">Uganda
+                                Limited</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-brand-primary transition font-medium">Home</a>
+                    <a href="about.html"
+                        class="text-brand-primary font-semibold border-b-2 border-brand-primary">About</a>
+                    <a href="programs.html"
+                        class="text-gray-600 hover:text-brand-primary transition font-medium">Programs</a>
+                    <a href="projects.html"
+                        class="text-gray-600 hover:text-brand-primary transition font-medium">Projects</a>
+                    <a href="impact.html"
+                        class="text-gray-600 hover:text-brand-primary transition font-medium">Impact</a>
+                    <a href="contact.html"
+                        class="text-gray-600 hover:text-brand-primary transition font-medium">Contact</a>
+                    <a href="donate.html"
+                        class="bg-brand-secondary text-white px-6 py-2.5 rounded-full font-bold hover:bg-brand-primary transition-all shadow-md">Donate
+                        Now</a>
+                </div>
+
+                <button class="md:hidden text-primary-dark" id="mobile-menu-btn">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Placeholder -->
+        <div class="hidden md:hidden bg-white border-t border-gray-100 p-4" id="mobile-menu">
+            <div class="flex flex-col space-y-4 text-center">
+                <a href="index.html" class="text-gray-600 font-bold">Home</a>
+                <a href="about.html" class="text-brand-primary font-bold">About</a>
+                <a href="programs.html" class="text-gray-600 font-bold">Programs</a>
+                <a href="projects.html" class="text-gray-600 font-bold">Projects</a>
+                <a href="impact.html" class="text-gray-600 font-bold">Impact</a>
+                <a href="contact.html" class="text-gray-600 font-bold">Contact</a>
+                <a href="donate.html" class="bg-primary text-white px-6 py-3 rounded-full font-bold text-center">Donate
+                    Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-brand-primary py-24 text-white relative overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&q=80&w=1500"
+                alt="About Header Bg" class="w-full h-full object-cover">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6">Our Journey & <span
+                    class="text-brand-accent">Mission</span></h1>
+            <p class="text-red-50 text-xl max-w-2xl mx-auto font-light leading-relaxed">
+                Cleansed Project Uganda Limited is more than an organization—it's a commitment to community empowerment
+                and moral transformation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-brand-primary font-extrabold text-sm uppercase tracking-widest mb-4 block">Our
+                        Story</span>
+                    <h2 class="text-4xl font-extrabold text-slate-900 mb-8">Founded to Fight Poverty and <span
+                            class="text-brand-primary underline decoration-brand-accent underline-offset-8">Empower
+                            Lives.</span></h2>
+                    <div class="space-y-6 text-gray-600 text-lg leading-relaxed">
+                        <p>
+                            Cleansed Project Uganda Limited started in 2019 with a small team of two visionary
+                            individuals who saw the direct impact of poverty in Manafwa District. What began as a
+                            focused effort to provide essential needs has grown into a comprehensive community
+                            development initiative.
+                        </p>
+                        <p>
+                            Our early programs included skill training in crafts and hairdressing, alongside a piggery
+                            program for widows. Despite the challenges brought by the COVID-19 pandemic, our resolve
+                            only strengthened. We resumed our mission in 2024 with a renewed focus on
+                            sustainability—starting with briquette making to mobilize funds and restart our core
+                            livelihood projects.
+                        </p>
+                        <p>
+                            Today, we work closely with local leaders and volunteers to identify community needs and
+                            implement practical, people-centered solutions that ensure long-term transformation.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <div
+                        class="absolute -inset-4 bg-brand-primary/10 rounded-3xl -rotate-2 group-hover:rotate-0 transition-transform duration-500">
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=1000"
+                        alt="Our Community Story"
+                        class="relative rounded-2xl shadow-2xl w-full h-[500px] object-cover border-8 border-white">
+                    <div
+                        class="absolute -bottom-8 -left-8 bg-white p-6 rounded-2xl shadow-xl max-w-[200px] hidden md:block">
+                        <p class="text-brand-primary font-bold text-3xl mb-1">5+</p>
+                        <p class="text-gray-600 font-medium text-sm">Years of Community Impact</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission, Vision, Values (3-Card Layout) -->
+    <section class="pb-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Mission Card -->
+                <div
+                    class="bg-slate-950 rounded-3xl p-10 text-white shadow-xl relative overflow-hidden group hover:-translate-y-2 transition-transform duration-300">
+                    <div
+                        class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16 transition-transform group-hover:scale-110">
+                    </div>
+                    <div class="flex items-center gap-4 mb-8">
+                        <div
+                            class="w-16 h-16 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center">
+                            <i data-lucide="target" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <h3 class="text-3xl font-extrabold font-heading">Mission</h3>
+                    </div>
+                    <p class="text-blue-50 text-lg leading-relaxed mb-6">
+                        To sensitize the community on how people can overcome burdens and enable them to be responsible
+                        people with higher moral values.
+                    </p>
+                </div>
+
+                <!-- Vision Card -->
+                <div
+                    class="bg-green-700 rounded-3xl p-10 text-white shadow-xl relative overflow-hidden group hover:-translate-y-2 transition-transform duration-300">
+                    <div
+                        class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16 transition-transform group-hover:scale-110">
+                    </div>
+                    <div class="flex items-center gap-4 mb-8">
+                        <div
+                            class="w-16 h-16 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center">
+                            <i data-lucide="eye" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <h3 class="text-3xl font-extrabold font-heading">Vision</h3>
+                    </div>
+                    <p class="text-green-50 text-lg leading-relaxed mb-6">
+                        To empower people of all ages to live in a society of creativity by acquiring various skills and
+                        knowledge to fight poverty.
+                    </p>
+                </div>
+
+                <!-- Values Card -->
+                <div
+                    class="bg-orange-500 rounded-3xl p-10 text-white shadow-xl relative overflow-hidden group hover:-translate-y-2 transition-transform duration-300">
+                    <div
+                        class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16 transition-transform group-hover:scale-110">
+                    </div>
+                    <div class="flex items-center gap-4 mb-8">
+                        <div
+                            class="w-16 h-16 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center">
+                            <i data-lucide="star" class="w-8 h-8 text-white"></i>
+                        </div>
+                        <h3 class="text-3xl font-extrabold font-heading">Core Values</h3>
+                    </div>
+                    <ul class="space-y-4 text-orange-50 text-lg">
+                        <li class="flex items-center gap-3">
+                            <div class="w-2 h-2 bg-white rounded-full"></div>
+                            Transparency
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-2 h-2 bg-white rounded-full"></div>
+                            Accountability
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-2 h-2 bg-white rounded-full"></div>
+                            Community ownership
+                        </li>
+                    </ul>
+                    <p class="mt-6 text-orange-50/80 text-sm italic">
+                        The pillars of every intervention we lead.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Objectives Section -->
+    <section class="section-padding bg-slate-950 text-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-extrabold mb-6">Our Strategic Objectives</h2>
+                <p class="text-slate-400 text-xl max-w-2xl mx-auto">Specific goals that drive our daily activities and
+                    long-term planning.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div
+                    class="bg-slate-900 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-brand-accent transition-all group">
+                    <div class="text-brand-accent mb-6 group-hover:scale-110 transition-transform"><i
+                            data-lucide="voice" class="w-10 h-10"></i></div>
+                    <h4 class="text-xl font-bold mb-4">Human Rights Advocacy</h4>
+                    <p class="text-slate-400 leading-relaxed">Ensuring that community voices are heard at various levels
+                        of decision-making within and outside the community.</p>
+                </div>
+                <div
+                    class="bg-slate-900 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-brand-accent transition-all group">
+                    <div class="text-brand-accent mb-6 group-hover:scale-110 transition-transform"><i
+                            data-lucide="activity" class="w-10 h-10"></i></div>
+                    <h4 class="text-xl font-bold mb-4">Health Promotion</h4>
+                    <p class="text-slate-400 leading-relaxed">Increasing awareness on sexually transmitted diseases and
+                        providing primary health care education.</p>
+                </div>
+                <div
+                    class="bg-slate-900 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-brand-accent transition-all group">
+                    <div class="text-brand-accent mb-6 group-hover:scale-110 transition-transform"><i
+                            data-lucide="graduation-cap" class="w-10 h-10"></i></div>
+                    <h4 class="text-xl font-bold mb-4">Adult Education</h4>
+                    <p class="text-slate-400 leading-relaxed">Providing learning opportunities to those who did not have
+                        an initial opportunity to attend school.</p>
+                </div>
+                <div
+                    class="bg-slate-900 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-brand-accent transition-all group">
+                    <div class="text-brand-accent mb-6 group-hover:scale-110 transition-transform"><i
+                            data-lucide="users-2" class="w-10 h-10"></i></div>
+                    <h4 class="text-xl font-bold mb-4">Economic Empowerment</h4>
+                    <p class="text-slate-400 leading-relaxed">Fostering small business initiatives and encouraging
+                        entrepreneurial spirit among women and youth.</p>
+                </div>
+                <div
+                    class="bg-slate-900 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-brand-accent transition-all group">
+                    <div class="text-brand-accent mb-6 group-hover:scale-110 transition-transform"><i
+                            data-lucide="shield-alert" class="w-10 h-10"></i></div>
+                    <h4 class="text-xl font-bold mb-4">Social Protection</h4>
+                    <p class="text-slate-400 leading-relaxed">Campaigning to end early child abuse, domestic violence,
+                        drug abuse, and teenage pregnancy.</p>
+                </div>
+                <div
+                    class="bg-slate-900 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-brand-accent transition-all group">
+                    <div class="text-brand-accent mb-6 group-hover:scale-110 transition-transform"><i
+                            data-lucide="sparkles" class="w-10 h-10"></i></div>
+                    <h4 class="text-xl font-bold mb-4">Spiritual Guidance</h4>
+                    <p class="text-slate-400 leading-relaxed">Providing time for prayer and worship to help individuals
+                        overcome life's various challenges.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-brand-primary font-extrabold text-sm uppercase tracking-widest mb-4 block">Our
+                    Team</span>
+                <h2 class="text-4xl font-extrabold text-slate-900 mb-6">The Dedicated Hearts Behind Our Work</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div
+                        class="w-48 h-48 mx-auto rounded-full overflow-hidden mb-6 ring-4 ring-brand-accent/20 group-hover:ring-brand-accent transition-all">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddec42c678?auto=format&fit=crop&q=80&w=400"
+                            alt="Project Director" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-xl font-extrabold text-slate-900">Project Director</h4>
+                    <p class="text-brand-primary font-semibold mb-2">Leadership</p>
+                </div>
+                <div class="text-center group">
+                    <div
+                        class="w-48 h-48 mx-auto rounded-full overflow-hidden mb-6 ring-4 ring-brand-accent/20 group-hover:ring-brand-accent transition-all">
+                        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&q=80&w=400"
+                            alt="Project Coordinator" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-xl font-extrabold text-slate-900">Project Coordinator</h4>
+                    <p class="text-brand-primary font-semibold mb-2">Operations</p>
+                </div>
+                <div class="text-center group">
+                    <div
+                        class="w-48 h-48 mx-auto rounded-full overflow-hidden mb-6 ring-4 ring-brand-accent/20 group-hover:ring-brand-accent transition-all">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=400"
+                            alt="Finance Officer" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-xl font-extrabold text-slate-900">Finance Officer</h4>
+                    <p class="text-brand-primary font-semibold mb-2">Accountability</p>
+                </div>
+                <div class="text-center group">
+                    <div
+                        class="w-48 h-48 mx-auto rounded-full overflow-hidden mb-6 ring-4 ring-brand-accent/20 group-hover:ring-brand-accent transition-all">
+                        <div class="w-full h-full bg-emerald-100 flex items-center justify-center text-primary">
+                            <i data-lucide="users" class="w-12 h-12"></i>
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-extrabold text-slate-900">Community Volunteers</h4>
+                    <p class="text-brand-primary font-semibold mb-2">Heart of the Mission</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white pt-24 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Org Info -->
+                <div class="col-span-1 md:col-span-2 lg:col-span-1">
+                    <div class="flex items-center gap-3 mb-8">
+                        <img src="organ-Logo.jpeg" alt="Cleansed Project Logo" class="h-16 w-auto brightness-0 invert">
+                        <div>
+                            <span
+                                class="block text-white font-extrabold text-xl leading-none uppercase tracking-tight">CLEANSED
+                                PROJECT</span>
+                            <span
+                                class="block text-secondary-light font-bold text-xs mt-1 uppercase tracking-[0.2em]">Uganda
+                                Limited</span>
+                        </div>
+                    </div>
+                    <p class="text-emerald-100/70 leading-relaxed mb-8 max-w-sm">
+                        Registered Community-Based Organization (CBO) dedicated to fighting poverty and empowering
+                        vulnerable families in Manafwa District through sustainable development.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-11 h-11 bg-white/5 border border-white/10 rounded-xl flex items-center justify-center hover:bg-primary hover:border-secondary-light transition-all group"><i
+                                data-lucide="facebook"
+                                class="w-5 h-5 text-secondary-light group-hover:text-white"></i></a>
+                        <a href="#"
+                            class="w-11 h-11 bg-white/5 border border-white/10 rounded-xl flex items-center justify-center hover:bg-primary hover:border-secondary-light transition-all group"><i
+                                data-lucide="twitter"
+                                class="w-5 h-5 text-secondary-light group-hover:text-white"></i></a>
+                        <a href="#"
+                            class="w-11 h-11 bg-white/5 border border-white/10 rounded-xl flex items-center justify-center hover:bg-primary hover:border-secondary-light transition-all group"><i
+                                data-lucide="instagram"
+                                class="w-5 h-5 text-secondary-light group-hover:text-white"></i></a>
+                        <a href="#"
+                            class="w-11 h-11 bg-white/5 border border-white/10 rounded-xl flex items-center justify-center hover:bg-primary hover:border-secondary-light transition-all group"><i
+                                data-lucide="linkedin"
+                                class="w-5 h-5 text-secondary-light group-hover:text-white"></i></a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div>
+                    <h4
+                        class="font-bold text-white text-lg mb-8 uppercase tracking-widest border-l-4 border-secondary-light pl-4">
+                        Quick Links</h4>
+                    <ul class="space-y-4">
+                        <li><a href="about.html"
+                                class="text-emerald-100/60 hover:text-secondary-light transition-all flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-4 h-4"></i> About Our Mission</a></li>
+                        <li><a href="programs.html"
+                                class="text-emerald-100/60 hover:text-secondary-light transition-all flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-4 h-4"></i> Core Programs</a></li>
+                        <li><a href="projects.html"
+                                class="text-emerald-100/60 hover:text-secondary-light transition-all flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-4 h-4"></i> Featured Projects</a></li>
+                        <li><a href="impact.html"
+                                class="text-emerald-100/60 hover:text-secondary-light transition-all flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-4 h-4"></i> Impact Reports</a></li>
+                        <li><a href="contact.html"
+                                class="text-emerald-100/60 hover:text-secondary-light transition-all flex items-center gap-2"><i
+                                    data-lucide="chevron-right" class="w-4 h-4"></i> Contact Us</a></li>
+                        <li><a href="donate.html"
+                                class="text-secondary-light font-bold hover:text-white transition-all flex items-center gap-2"><i
+                                    data-lucide="heart" class="w-4 h-4"></i> Donate Now</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Detailed -->
+                <div>
+                    <h4
+                        class="font-bold text-white text-lg mb-8 uppercase tracking-widest border-l-4 border-secondary-light pl-4">
+                        Get in Touch</h4>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <div class="bg-emerald-800/50 p-2.5 rounded-lg text-secondary-light"><i
+                                    data-lucide="map-pin" class="w-5 h-5"></i></div>
+                            <div>
+                                <span class="block text-emerald-300 text-xs font-bold uppercase mb-1">Location</span>
+                                <span class="text-emerald-100/80">Kimaluli Subcounty, Manafwa District, Uganda</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="bg-emerald-800/50 p-2.5 rounded-lg text-secondary-light"><i data-lucide="mail"
+                                    class="w-5 h-5"></i></div>
+                            <div>
+                                <span class="block text-emerald-300 text-xs font-bold uppercase mb-1">Primary
+                                    Email</span>
+                                <span class="text-emerald-100/80">mariebiynx@gmail.com</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="bg-emerald-800/50 p-2.5 rounded-lg text-emerald-400"><i data-lucide="phone"
+                                    class="w-5 h-5"></i></div>
+                            <div>
+                                <span class="block text-emerald-300 text-xs font-bold uppercase mb-1">Contact
+                                    Numbers</span>
+                                <span class="block text-emerald-100/80">+256 751 585 499</span>
+                                <span class="block text-emerald-100/80">+256 787 606 082</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div>
+                    <h4
+                        class="font-bold text-white text-lg mb-8 uppercase tracking-widest border-l-4 border-emerald-500 pl-4">
+                        Stay Updated</h4>
+                    <p class="text-emerald-100/60 mb-6 text-sm">Subscribe to our newsletter for impact updates and
+                        community stories.</p>
+                    <form class="space-y-3">
+                        <input type="email" placeholder="Email Address"
+                            class="w-full bg-white/5 border border-white/10 p-4 rounded-xl text-white placeholder:text-emerald-100/30 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-transparent transition-all">
+                        <button
+                            class="w-full bg-emerald-600 text-white font-extrabold p-4 rounded-xl hover:bg-primary-light transition-all shadow-lg hover:shadow-emerald-500/20">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-12 text-center">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                    <p class="text-emerald-100/40 text-sm">© 2026 Cleansed Project Uganda Limited. All rights reserved.
+                    </p>
+                    <div class="flex gap-8 text-sm text-emerald-100/40">
+                        <a href="#" class="hover:text-emerald-400 transition-all">Privacy Policy</a>
+                        <a href="#" class="hover:text-emerald-400 transition-all">Terms of Service</a>
+                        <a href="#" class="hover:text-emerald-400 transition-all">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+
+</html>
